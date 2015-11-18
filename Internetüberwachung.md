@@ -1,0 +1,3 @@
+Die Internetüberwachung erlaubt es, bei Problemen schnell die Ursache zu identifizieren, indem sie schnell eine Übersicht vom Router bis zu Google liefert. Diese ist jedoch aktuell nur für das Inter II eingerichtet, für andere Wohnheime fehlen mir die Informationen.
+
+[Downloadverzeichnis] (https://github.com/mbfan/wohnheimtools/tree/master/Inter%20IIInternet%C3%BCberwachung/Inter%20IIInternet%C3%BCberwachung/bin/Debug) Die XML-Dateien werden nicht benötigt.
